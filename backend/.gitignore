@@ -1,0 +1,114 @@
+# ==========================
+#  BUILD SYSTEM
+# ==========================
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Maven (w razie gdyby coś było)
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# ==========================
+#  IDE / EDITORS
+# ==========================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# VS Code
+.vscode/
+
+# ==========================
+#  OS FILES
+# ==========================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS (na przyszłość)
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==========================
+#  APPLICATION FILES
+# ==========================
+
+# Logs
+*.log
+logs/
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# ==========================
+#  SPRING / JAVA
+# ==========================
+
+# Compiled class files
+*.class
+
+# Local environment config
+application-local.properties
+application-local.yaml
+application-local.yml
+
+# Common sensitive config files
+.env
+*.env
+.env.*
+
+# ==========================
+#  DOCKER / COMPOSE
+# ==========================
+
+# Local docker data
+docker-data/
+**/docker-data/
+**/.docker/
+**/.containers/
+
+# ==========================
+#  OTHER COMMON FILES
+# ==========================
+
+# Java tooling
+*.hprof
+*.bak
+*.orig
+*.rej
+
+# Lombok
+lombok.config
+
+# IntelliJ local HTTP client requests
+http-requests/
+
+# Node (gdyby był front w tym repo)
+node_modules/
+dist/
+
+# ==========================
+#  GRADLE WRAPPER SAFETY
+# ==========================
+
+# Allow only wrapper JAR + properties
+# Ignore accidental other wrapper files
+gradlew.bat
+gradlew
